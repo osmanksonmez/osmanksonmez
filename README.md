@@ -17,7 +17,6 @@ My work focuses on turning ambitious ideas—digital sovereignty, agentic system
 
 * Helping lead **Pardus and Open Source Technologies** at TÜBİTAK BİLGEM YTE
 * Developing strategies for large-scale open-source adoption in public institutions
-* Exploring **PARS / LLMOS**, a secure and local-first AI assistant architecture for operating systems
 * Designing agentic experiences where users express intent while AI securely coordinates applications and system tools
 * Building product models that combine public value, open ecosystems, and commercial sustainability
 * Supporting collaboration between government, universities, industry, startups, and open-source communities
